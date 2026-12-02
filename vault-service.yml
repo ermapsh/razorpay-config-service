@@ -5,7 +5,7 @@ server:
 
 spring:
   datasource:
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/razorpay-operations}
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/razorpay-vault}
     username: ${DB_USER:mahesh}
     password: ${DB_PASSWORD:password}
     driver-class-name: org.postgresql.Driver
@@ -46,7 +46,7 @@ spring:
 
   flyway:
     enabled: false
-    url: ${DB_URL:jdbc:postgresql://localhost:5432/razorpay-operations}
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/razorpay-vault}
     user: ${DB_USER:mahesh}
     password: ${DB_PASSWORD:password}
     baseline-on-migrate: false

@@ -8,7 +8,7 @@ app:
       - "/v1/auth/**"
       - "/webhook/**"
       - "/actuator/**"
-      
+
   rate-limit:
     method: fixed
     use-case:
@@ -40,17 +40,6 @@ spring:
               uri: ${OPERATIONS_SERVICE_URI:lb://operations-service}
               predicates:
                 - Path=/webhook/**
-
-jwt:
-  secret-key: Vj1yrAp3xRycy0HOIbCCBtpx/EAotKV7cbqyrHzu3GMnvlE8BqdCyOwUJgjXE1rWUSx9f0hZ+b1YVTI5RSQcEg==
-
-
----
-
-spring:
-  config:
-    activate:
-      on-profile: k8s
 
 jwt:
   secret-key: ${JWT_SECRET}

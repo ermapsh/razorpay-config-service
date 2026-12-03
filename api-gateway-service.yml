@@ -22,27 +22,27 @@ spring:
         webmvc:
           routes:
             - id: merchant-service
-              uri: ${MERCHANT_SERVICE_URI:lb://merchant-service}
+              uri: lb://merchant-service
               predicates:
                 - Path=/v1/auth/**, /v1/merchants/**
 
             - id: payment-service
-              uri: ${PAYMENT_SERVICE_URI:lb://payment-service}
+              uri: lb://payment-service
               predicates:
-                - Path=/v1/orders/**, /v1/payments/**
+                - Path=/v1/order/**, /v1/payment/**
 
             - id: vault-service
-              uri: ${VAULT_SERVICE_URI:lb://vault-service}
+              uri: lb://vault-service
               predicates:
                 - Path=/v1/vault/**
 
             - id: operations-service
-              uri: ${OPERATIONS_SERVICE_URI:lb://operations-service}
+              uri: lb://operations-service
               predicates:
                 - Path=/webhook/**
 
 jwt:
-  secret-key: asfd9asfdaoijfalkjl23u4oi5jlkjf98790890890ugojvakglsdfjn8yuh
+  secret-key: ${JWT_SECRET:Vj1yrAp3xRycy0HOIbCCBtpx/EAotKV7cbqyrHzu3GMnvlE8BqdCyOwUJgjXE1rWUSx9f0hZ+b1YVTI5RSQcEg==}
 
 
 ---
@@ -53,4 +53,4 @@ spring:
       on-profile: k8s
 
 jwt:
-  secret-key: ${JWT_SECRET}
+  secret-key: ${JWT_SECRET:Vj1yrAp3xRycy0HOIbCCBtpx/EAotKV7cbqyrHzu3GMnvlE8BqdCyOwUJgjXE1rWUSx9f0hZ+b1YVTI5RSQcEg==}

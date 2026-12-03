@@ -8,7 +8,7 @@ app:
       - "/v1/auth/**"
       - "/webhook/**"
       - "/actuator/**"
-
+      
   rate-limit:
     method: fixed
     use-case:
@@ -42,4 +42,15 @@ spring:
                 - Path=/webhook/**
 
 jwt:
-  secret-key: Vj1yrAp3xRycy0HOIbCCBtpx/EAotKV7cbqyrHzu3GMnvlE8BqdCyOwUJgjXE1rWUSx9f0hZ+b1YVTI5RSQcEg==
+  secret-key: asfd9asfdaoijfalkjl23u4oi5jlkjf98790890890ugojvakglsdfjn8yuh
+
+
+---
+
+spring:
+  config:
+    activate:
+      on-profile: k8s
+
+jwt:
+  secret-key: ${JWT_SECRET}

@@ -4,6 +4,8 @@ server:
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/razorpay-merchant
+    username: mahesh
+    password: password
 
 jwt:
   secret-key: Vj1yrAp3xRycy0HOIbCCBtpx/EAotKV7cbqyrHzu3GMnvlE8BqdCyOwUJgjXE1rWUSx9f0hZ+b1YVTI5RSQcEg==

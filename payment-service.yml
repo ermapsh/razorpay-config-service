@@ -4,6 +4,8 @@ server:
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/razorpay-payments
+    username: mahesh
+    password: password
   cloud:
     openfeign:
       client:

@@ -41,6 +41,12 @@ spring:
               predicates:
                 - Path=/webhook/**
 
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}  
+
 jwt:
   secret-key: Vj1yrAp3xRycy0HOIbCCBtpx/EAotKV7cbqyrHzu3GMnvlE8BqdCyOwUJgjXE1rWUSx9f0hZ+b1YVTI5RSQcEg==
 

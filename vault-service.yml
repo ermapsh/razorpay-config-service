@@ -13,3 +13,6 @@ spring:
       ddl-auto: update
     show-sql: true
     open-in-view: false
+
+vault:
+  master-key: awn7B/A/8FfxDCgliiWlYWKqBIU7BTeXA9/c5eWKXpM=

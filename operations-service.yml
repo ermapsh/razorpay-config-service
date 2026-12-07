@@ -20,10 +20,6 @@ spring:
             connectTimeout: 2000
             readTimeout: 5000
 
-  kafka:
-    consumer:
-      group-id: operations-service-group
-
   # flyway:
   #   enabled: false
   #   url: ${DB_URL:jdbc:postgresql://localhost:5432/razorpay-operations}

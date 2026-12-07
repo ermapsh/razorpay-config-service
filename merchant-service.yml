@@ -2,10 +2,16 @@ server:
   port: 9010
 
 spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+
   datasource:
     url: jdbc:postgresql://localhost:5432/razorpay-merchant
-    username: mahesh
-    password: password
+    username: ${DB_USER:mahesh}
+    password: ${DB_PASSWORD:password}
 
 jwt:
   secret-key: Vj1yrAp3xRycy0HOIbCCBtpx/EAotKV7cbqyrHzu3GMnvlE8BqdCyOwUJgjXE1rWUSx9f0hZ+b1YVTI5RSQcEg==

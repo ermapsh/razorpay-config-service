@@ -1,7 +1,5 @@
 server:
   port: 9040
-  servlet:
-    context-path: /vault
 
 spring:
   datasource:

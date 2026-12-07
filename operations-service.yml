@@ -1,8 +1,6 @@
 
 server:
-  port: 9020
-  servlet:
-    context-path: /operations
+  port: 9030
 
 spring:
   datasource:

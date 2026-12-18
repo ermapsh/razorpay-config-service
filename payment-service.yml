@@ -4,8 +4,8 @@ server:
 spring:
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/razorpay-payments}
-    username: ${DB_USER:mahesh}
-    password: ${DB_PASSWORD:password}
+    username: mahesh
+    password: password
     driver-class-name: org.postgresql.Driver
 
   cloud:
@@ -89,3 +89,13 @@ app:
 
 jwt:
   secret-key: Vj1yrAp3xRycy0HOIbCCBtpx/EAotKV7cbqyrHzu3GMnvlE8BqdCyOwUJgjXE1rWUSx9f0hZ+b1YVTI5RSQcEg==
+
+---
+spring:
+  config:
+    activate:
+      on-profile: k8s
+  datasource:
+    url: jdbc:postgresql://postgres.razorpay-core.svc.cluster.local:5432/razorpay-payments
+    username: payments_user
+    password: ${PAYMENTS_DB_PASSWORD}

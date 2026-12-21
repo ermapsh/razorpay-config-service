@@ -82,10 +82,10 @@ app:
       refund: refund.events
       settlement: settlement.events
 
-  # webhook:
-  #   delivery:
-  #     redis-key: "webhook-retry"
-  #     poll-size: 100
+  webhook:
+    delivery:
+      redis-key: "webhook-retry"
+      poll-size: 100
 
 ---
 spring:
